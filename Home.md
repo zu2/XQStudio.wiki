@@ -4,6 +4,7 @@ Future
 - can compile with Delphi10.2
 - Unicode ready
 - File format compatible with XQStudio1.63 (maybe). File contains GB2312(CP936) text not Unicode.
+- Japanization
 
 BUGS
 - 棋图(Qipu) was broken
