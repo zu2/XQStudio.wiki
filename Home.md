@@ -11,6 +11,7 @@ BUGS
 
 BUGS?
 - can't make many branch. why?
+- contains many bugs (maybe).
 
 Memo
 - XQF file version 2.4 not 1.0
