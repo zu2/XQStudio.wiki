@@ -1,4 +1,4 @@
-Welcome to the XQStudio wiki!
+Welcome to the 象棋演播室(XQStudio) wiki!
 
 Future
 - can compile with Delphi10.2
